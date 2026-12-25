@@ -11,8 +11,9 @@ android {
     // BRouter finds the way on the phone. Its source lies in the folder "brouter".
     sourceSets["main"].java.srcDir("../brouter")
     compileOptions { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = JavaVersion.VERSION_1_8 }
-    kotlinOptions { jvmTarget = "1.8" }
 }
+
+kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8) } }
 
 dependencies {
     implementation("org.maplibre.gl:android-sdk-opengl:13.8.1")
