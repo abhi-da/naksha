@@ -1,0 +1,57 @@
+# Walking: the short way, but rather on footpaths and small roads than along fast ones.
+---context:global
+assign validForFoot 1
+assign downhillcost 0
+assign downhillcutoff 1.5
+assign uphillcost 0
+assign uphillcutoff 1.5
+assign turnInstructionMode = 1
+assign turnInstructionCatchingRange = 20
+assign turnInstructionRoundabouts = false
+assign pass1coefficient = 1.5
+assign pass2coefficient = 0
+
+---context:way
+assign turncost = 0
+assign initialclassifier = if route=ferry then 1 else 0
+assign initialcost = if route=ferry then 5000 else 0
+assign small = highway=footway|path|pedestrian|steps|living_street|residential|service|track|cycleway|unclassified|road|bridleway
+assign footaccess =
+  if foot=no|private|use_sidepath then false
+  else if foot=yes|designated|permissive|destination then true
+  else if access=no|private then false
+  else if highway=motorway|motorway_link then false
+  else if motorroad=yes then false
+  else true
+assign costfactor =
+  if and highway= not route=ferry then 10000
+  else if highway=proposed|abandoned|construction then 10000
+  else if not footaccess then 10000
+  else if route=ferry then 5.67
+  else if highway=footway|pedestrian|path|living_street then 1.0
+  else if highway=steps then 1.35
+  else if small then 1.06
+  else if highway=tertiary|tertiary_link then 1.14
+  else if highway=secondary|secondary_link then 1.2
+  else if highway=primary|primary_link then 1.28
+  else 1.6
+assign priorityclassifier =
+  if highway=trunk|trunk_link then 28
+  else if highway=primary|primary_link then 26
+  else if highway=secondary|secondary_link then 24
+  else if highway=tertiary|tertiary_link then 22
+  else if highway=unclassified then 20
+  else if highway=residential|living_street|service then 18
+  else if highway=footway|pedestrian|path|cycleway|track then 16
+  else if highway=steps then 14
+  else 0
+assign isbadoneway = false
+assign isgoodoneway = false
+assign isroundabout = junction=roundabout
+assign islinktype = false
+assign isgoodforcars = greater priorityclassifier 17
+assign classifiermask add isbadoneway add multiply isgoodoneway 2 add multiply isroundabout 4 add multiply islinktype 8 multiply isgoodforcars 16
+
+---context:node
+assign footaccess = if foot=no|private then false else if foot=yes|designated|permissive then true else if access=no|private then false else true
+assign initialcost = if footaccess then 0 else 1000000

@@ -1,0 +1,10 @@
+{
+  "version": "1.8.2",
+  "page": "https://github.com/abhi-da/naksha/releases/latest",
+  "servers": {
+    "photon": "https://photon.komoot.io",
+    "nominatim": "https://nominatim.openstreetmap.org",
+    "overpass": "https://overpass-api.de/api/interpreter",
+    "valhalla": "https://valhalla1.openstreetmap.de"
+  }
+}

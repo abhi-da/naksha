@@ -1,0 +1,11 @@
+Naksha is a light map app for India, built on OpenStreetMap. No account, no advertising, no tracking.
+
+* Search, places nearby, directions and spoken guidance for car, two-wheeler, bus, train, metro and walking
+* Door-to-door trips with fares, and official auto and taxi fares for several cities
+* Mumbai locals, metro maps and long-distance trains, also without a connection
+* Directions and maps offline
+* Treks: forts and peaks, contour lines, recording and GPX
+* Official disaster warnings, rain on the way, air quality
+* Contribute: add the shops, villages and tolas that are missing, for everybody
+
+Train and bus times are unofficial and can be wrong. Look at the road, not only at the map.

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Naksha</string>
+    <string name="short_search">Search</string>
+    <string name="short_work">Go to work</string>
+    <string name="short_home">Go home</string>
+    <color name="icon_back">#161B19</color>
+    <color name="ground">#EFF1EF</color>
+    <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#D92D20</item>
+        <item name="android:colorControlActivated">#D92D20</item>
+    </style>
+</resources>

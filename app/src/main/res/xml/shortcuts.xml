@@ -1,0 +1,11 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/short_search" android:shortcutShortLabel="@string/short_search">
+        <intent android:action="app.naksha.GO" android:targetPackage="app.naksha" android:targetClass="app.naksha.MainActivity"><extra android:name="to" android:value="search"/></intent>
+    </shortcut>
+    <shortcut android:shortcutId="work" android:enabled="true" android:icon="@drawable/short_work" android:shortcutShortLabel="@string/short_work">
+        <intent android:action="app.naksha.GO" android:targetPackage="app.naksha" android:targetClass="app.naksha.MainActivity"><extra android:name="to" android:value="work"/></intent>
+    </shortcut>
+    <shortcut android:shortcutId="home" android:enabled="true" android:icon="@drawable/short_home" android:shortcutShortLabel="@string/short_home">
+        <intent android:action="app.naksha.GO" android:targetPackage="app.naksha" android:targetClass="app.naksha.MainActivity"><extra android:name="to" android:value="home"/></intent>
+    </shortcut>
+</shortcuts>

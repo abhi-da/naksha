@@ -1,0 +1,12 @@
+==See==
+* {{see
+| name=Film City | alt=Dadasaheb Phalke Chitranagari | address= | lat=19.1613 | long=72.8867 | directions=suburban: {{station|Goregaon|western}}
+| wikidata=Q3072027
+| content=The film studio complex where many [[Bollywood tourism|Bollywood]] films are shot. Guided tours take you to old and live sets.
+}}
+* {{see | name=Mandapeshwar Caves | address=Laxman Mhatre Rd, Dahisar W | lat=19.245111 | long=72.853225 | wikidata=Q12444660 | content= }}
+==Do==
+* {{do | name=Manori Beach | lat=19.21 | long=72.79 | directions=from {{station|Malad|western}} an auto or bus to Marve, then the ferry | price=₹2.50 per person for the ferry | content=An island with nice beaches, but dangerous for swimming. The northern side is cleaner. }}
+* {{do | name=Veer Savarkar Udyan Garden | lat=19.2264 | long=72.8500 | content=Jogging track, boating, a play garden and skating. }}
+==Buy==
+* {{buy | name=Oberoi Mall | url=http://www.oberoimall.com/ | lat=19.1738 | long=72.8604 | hours=daily 11AM-9:30PM | content=Over 500 brands under one roof. }}
